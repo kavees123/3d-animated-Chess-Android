@@ -1,0 +1,12 @@
+node_modules/
+build/
+work/
+offline/dist/
+android/assets/
+*.apk
+*.jks
+*.p12
+*.pass
+.gradle/
+.idea/
+local.properties

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06111c">
+<title>Runeveil Chess</title>
+<style>
+/*FONTS*/
+*{box-sizing:border-box}
+:root{color-scheme:dark}
+body{margin:0;background:radial-gradient(ellipse at 75% 30%,#1b3344,transparent 53%),radial-gradient(ellipse at 22% 65%,#0c2330,transparent 65%),#040b15;color:#fff1d7;font:15px Body,Arial,sans-serif;display:grid;place-items:center;height:100vh;height:100dvh;overflow:hidden;overscroll-behavior:none}
+main{width:min(100vw,47.51vh);width:min(100vw,47.51dvh);aspect-ratio:420/884;position:relative;box-shadow:0 0 0 1px #84704e77,0 12px 72px #0009;overflow:hidden}
+canvas,#targets{position:absolute;inset:0;width:100%;height:100%;display:block}
+button{cursor:pointer;touch-action:manipulation;font:15px BodyB,Arial;color:inherit}
+#targets button{position:absolute;background:transparent;border:0;margin:0;padding:0;-webkit-tap-highlight-color:transparent;touch-action:none}
+@media(hover:hover){#targets button:hover{background:#ffe3ad13}}
+#targets button:active{background:#ffdf9f25}
+#targets button:focus-visible{outline:2px solid #a1ffdf;outline-offset:-3px}
+#loading,#message{position:absolute;text-align:center;left:5%;right:5%;top:43%;font:28px Rune,serif;color:#ffdc9a;pointer-events:none}
+#message{top:69%;border-radius:7px;background:#0d2636;border:1px solid #c1a471;font:14px Body;padding:12px;box-shadow:0 0 16px #0009}
+dialog{width:min(375px,91vw);padding:25px 22px;border:1px solid #b99559;border-radius:13px;background:linear-gradient(140deg,#162f41,#091624 70%);color:#fff2d5;max-height:90vh;max-height:90dvh;box-shadow:0 20px 70px #0009}
+dialog::backdrop{background:#020914b8}
+h2{font:28px Rune,serif;margin:0 25px 15px 0}
+p{font:15px/1.55 Body,sans-serif;white-space:pre-wrap;margin:0 0 21px;color:#d5e5ed;max-height:46vh;overflow:auto}
+#options{display:grid;gap:9px}
+dialog button{min-height:43px;border:1px solid #526777;border-radius:6px;background:#142d40}
+dialog button:first-child{background:linear-gradient(118deg,#e7b878,#ffe4b3,#e5b575);color:#281b0d;border:none}
+dialog button:hover{filter:brightness(1.16)}
+#dismiss{position:absolute;right:9px;top:12px;width:44px;font-size:26px;background:none;border:none;color:#d2e2eb}
+</style></head>
+<body>
+<main>
+<canvas id="face" width="840" height="1768" aria-hidden="true"></canvas>
+<canvas id="motion" width="840" height="1768" aria-hidden="true"></canvas>
+<div id="targets" aria-label="Runeveil Chess"></div>
+<div role="status" id="loading">Runeveil Chess</div>
+<div role="status" id="message" hidden></div>
+</main>
+<dialog id="panel" aria-labelledby="heading"><h2 id="heading"></h2><p id="bodyText"></p><div id="options"></div><button id="dismiss" aria-label="Close">×</button></dialog>
+<script>
+'use strict';
+const sf=__FISH__;
+const pack=__ASSETS__;
+/*GAME*/
+</script></body></html>
